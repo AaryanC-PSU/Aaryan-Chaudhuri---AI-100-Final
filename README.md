@@ -28,7 +28,7 @@ Because no real gameplay dataset was available, the project uses synthetic data.
 |---|---|
 | `Aaryan C- AI-100 Final Report.pdf` | Final written report. This explains the original AI system, debugging method, all 10 bug cases, GenAI reflection process, and what I learned about AI systems. |
 | `bug_case_table.xlsx` | Spreadsheet table for all 10 bug cases. It includes the original snippet, buggy snippet, initial reflection, GenAI label, GenAI guidance, revised reflection, and final fix. |
-| `Code & Misc/main.py` | Main entry point for running the fixed model or any of the 10 bug cases. |
+| `Code & Misc/main.py` | Command-line menu for running the fixed model or any of the 10 bug cases. |
 | `Code & Misc/fixed_model.py` | Clean working version of the neural network pipeline. |
 | `Code & Misc/bug_cases.py` | Ten intentional bug cases matching the assignment requirements. |
 | `Code & Misc/requirements.txt` | Python dependencies needed to run the code. |
@@ -59,9 +59,9 @@ The code is located in the `Code & Misc` folder.
 9. Extreme class imbalance
 10. Wrong feature order during prediction
 
-`main.py` provides one entry point for the clean model and the bug cases.
+`main.py` provides a simple menu so the fixed model and bug cases can be run from one place.
 
-## Running the Code
+## How to Run
 
 From the repository root:
 
@@ -77,6 +77,18 @@ If your system uses `python3` instead of `python`, use:
 cd "Code & Misc"
 pip3 install -r requirements.txt
 python3 main.py
+```
+
+The menu will show:
+
+```text
+AI-100 Final Project Debugging Lab
+1. Run fixed model
+2. Run bug case 1
+...
+11. Run bug case 10
+12. Run all bug cases
+0. Exit
 ```
 
 ## How the Written Components Connect
